@@ -1,4 +1,4 @@
-You traded a number of Screamer limbs to Sabit in Hospice's trade quarter for an "unlimited passage, unlimited capacity" train ticket to the Valdishal Grand Line, which you were told was still somehow running despite the destruction of overland Stalrad infrastructure during the War.
+You [[Arms for the Rich|traded a number of Screamer limbs to Sabit]] in Hospice's trade quarter for an "unlimited passage, unlimited capacity" train ticket to the Valdishal Grand Line, which you were told was still somehow running despite the destruction of overland Stalrad infrastructure during the War.
 
 Deciding to board the train, you awaited its supposed first stop a few hours outside of Hospice, which consisted of a few barely visible train tracks underneath sand and dirt. The train's arrival was preceded with roiling cyan mist, followed by the sudden appearance of the train and *then* the clamour of metal against track. It was clear that the train was primarily magical, rather than truly technological, in nature.
 
