@@ -1,0 +1,7 @@
+You traded a number of Screamer limbs to Sabit in Hospice's trade quarter for an "unlimited passage, unlimited capacity" train ticket to the Valdishal Grand Line, which you were told was still somehow running despite the destruction of overland Stalrad infrastructure during the War.
+
+Deciding to board the train, you awaited its supposed first stop a few hours outside of Hospice, which consisted of a few barely visible train tracks underneath sand and dirt. The train's arrival was preceded with roiling cyan mist, followed by the sudden appearance of the train and *then* the clamour of metal against track. It was clear that the train was primarily magical, rather than truly technological, in nature.
+
+You met the [[Skofnildr|conductor]], and decided to board the train to Valdishal. You found yourself stuck in the repetitive nightmares born of the conductor's traumatized mind, experiencing some prior Urzithan attack on the train as a time loop. The loop continued until you figured out a way to defeat the myriad attackers and prevent the Grand Line's nuclear core from being sabotaged.
+
+Soon after resolving the conductor's nightmare - at least for the moment - you arrived safely in Draumheim.
