@@ -20,7 +20,7 @@ You learned Skofnildr's true nature when you [[The Fourth Sect|reached the botto
 >
 >The Triumvirate were furious. They spent years coming up with a plan to defeat Him. And so they visited us, here, in His temple. We swear we didn’t know.
 
-You met a simulacrum of Skofnildr at the end of the muralled hallway, and you gave him a copy of a device that had been fabricated by robotic avatars of the Triumvirate. This drove the simulacrum mad, and caused his death - but not before he revealed to you that he [[Three and One|misses his siblings]], and that the real version of him could be saved from madness by retrieving the real version of the device from deep within his beard.
+You met a simulacrum of Skofnildr at the end of the muralled hallway, and you gave him a copy of a device that had been fabricated by robotic avatars of the Triumvirate. This drove the simulacrum mad, and caused his death - but not before he revealed to you that he [[Three And One|misses his siblings]], and that the real version of him could be saved from madness by retrieving the real version of the device from deep within his beard.
 ## The Madman
 You returned to Skofnildr at the Valdishal Grand Line, and delved within his beard to reach his [[divine realm]], [[Null Storage]]. You persisted through the realm's technological dangers to reach the epicenter, a crash site where the device had fallen. There, Skofnildr in his maddened state tried to intervene, begging you not to destroy the device. You reached the center and disassembled it, freeing Skofnildr of his insanity.
 ## The God
