@@ -1,7 +1,0 @@
-The first time you explored Forsyning and delved into Supply Depot D, you found mention of an entity named [[Furls-His-Wings]] in the logs of a Warforged technician who believed that they were responsible for directing the Sunlancer's energy at Forsyning every four months.
-
-The second time you witnessed the Sunlancer's fury, an angel fell from the sky. Once he awoke from unconsciousness, he told you his name: Furls-His-Wings.
-
-Furls-His-Wings fought alongside the Urzithans and the Triumvirate during the Great War. Near its heights, he participated in the Battle of the Sunlancer, wherein the Stalrad sent their zeppelins and steel dragons to disable the Sunlancer before it could fire upon the population center of Tollard. The battle obliterated both sides - except Furls-His-Wings, who awoke some time later alone on the dirt below. Seeing now the evils to which the Sunlancer had been purposed, before it could fire again, he flew inside, grasped the mechanisms within, and forcibly angled it towards an area of the Shattered Expanse he believed was unoccupied. For the next one-hundred years of the, Furls-His-Wings forced the Sunlancer to only fire at one this one spot, bearing the full brunt of the Sunlancer's fire directly on his back every four months.
-
-With Furls-His-Wings no longer occupying the Sunlancer, it is free to fire wherever it has been trying to all these years. Furls-His-Wings believes it was trying to point at Exile, the Urzithan's maximum security dimensional prison complex.
