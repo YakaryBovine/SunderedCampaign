@@ -1,0 +1,5 @@
+The [[Material Plane]] is held together by a purple-blue crystalline lattice network known as the [[Leyline|Leylines]]. This structure constitutes and enforces reality, in a manner that binds its inhabitants - mortals and travelling [[Spirit|Spirits]] alike - to certain physical laws.
+
+The crystalline structure can be subtly manipulated through intricate patterns of tone, movement, and energy, the summation of which are known as spells. These spells cause precise, calculated ripples in the Leylines, in turn affecting reality in predictable ways. [[Wizard|Wizards]] are those rare individual who have dedicated their lives to the study of this Arcane magic, and are the sole wielders of its power.
+
+As Arcane magic both originates from and affects the material world, it has the capacity to be permanent, taking the form of enchantments, workings, curses, and rituals, which can only be removed through further acts of the Arcane or the destruction of the subject.

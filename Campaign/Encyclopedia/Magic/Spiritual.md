@@ -1,0 +1,5 @@
+The [[Ethereal Plane]] wraps around the [[Material Plane|Material]] like a blanket, affording the [[Spirit]] inhabitants there the ability to manipulate it through imagination and willpower. Unawakened Spirits lack both of these attributes and are unable to exercise their abilities, and can only gain them through transformative insights into the Material. Once awakened, all Spirits gain a measure of power dependent on their form.
+
+Mortals can gain access to spiritual magic through these awakened Spirits. For instance, [[Cleric|Clerics]] can gain power from [[God|Gods]] through theological practice, [[Warlock|Warlocks]] from [[Fiend|Fiends]] through pacts and sacrifices, and [[Druid|Druids]] from [[Primal|Primals]] through the defense of nature.
+
+Much like Spirits themselves, Spiritual magic is fleeting and immaterial. Even the most powerful blessing will dissipate with the death of the God sustaining it.
