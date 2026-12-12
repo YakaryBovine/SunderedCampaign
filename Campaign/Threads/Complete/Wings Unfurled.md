@@ -1,4 +1,4 @@
-The first time you explored Forsyning and delved into Supply Depot D, you found mention of an entity named [[Furls-His-Wings]] in the logs of a Warforged technician who believed that they were responsible for directing the Sunlancer's energy at Forsyning every four months.
+The first time you explored Forsyning and delved into Supply Depot D, you found mention of an entity named [[Furls-His-Wings]] in the logs of a Warforged technician who believed that they were responsible for directing the [[Sunlancer]]'s energy at Forsyning every four months.
 
 The second time you witnessed the Sunlancer's fury, an angel fell from the sky. Once he awoke from unconsciousness, he told you his name: Furls-His-Wings.
 
