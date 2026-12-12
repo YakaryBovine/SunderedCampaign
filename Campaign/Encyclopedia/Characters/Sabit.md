@@ -1,4 +1,4 @@
-Sabit is a Vurum-Khal, a member of the ruling caste of Hospice descended from the priests and priestesses of the grand temple to Ashur-Namta that once stood at its site. She is well-known for abrasive but ultimately friendly attitude, and her special interest in Stalrad [[Technology|technology]] that earns her some ire from her fellow Collectors.
+Sabit is a Vurum-Khal, a member of the ruling caste of Hospice descended from the priests and priestesses of the grand temple to [[Ashur-Namta]] that once stood at its site. She is well-known for abrasive but ultimately friendly attitude, and her special interest in Stalrad [[Technology|technology]] that earns her some ire from her fellow Collectors.
 
 Sabit has an assistant named Gunn, and owes much of her standing within the Collectors to him; he leads the maintenance of her technological collection, and is one of the few people left on the continent with the knowledge to understand any of it.
 

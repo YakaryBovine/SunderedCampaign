@@ -12,7 +12,7 @@ You learned Skofnildr's true nature when you [[The Fourth Sect|reached the botto
 >
 >So he made a choice. He left the world of Gods to live in the Material, and in so doing became the God of Rejecting Divinity for Mundane Trinkets. 
 >
->He roamed the world for millennia, collecting what trinkets he could and storing them in his infinitely deep beard. He could not hide from mortals, for his arrival was always heralded by a roiling cyan mist and his telltale furnace sigh. He was hounded constantly by his family, Khalumet, Ashur-Namta, and Urhat-Zel, who every year tried to give him the gift of true divinity. He always rejected them. 
+>He roamed the world for millennia, collecting what trinkets he could and storing them in his infinitely deep beard. He could not hide from mortals, for his arrival was always heralded by a roiling cyan mist and his telltale furnace sigh. He was hounded constantly by his family, Khalumet, [[Ashur-Namta]], and Urhat-Zel, who every year tried to give him the gift of true divinity. He always rejected them. 
 >
 >One day he discovered the Stalrad. They had wondrous trinkets like he had never seen, and he loved them. But he knew they would hate him, so he kept to the shadows, only picking up their scraps. 
 >
