@@ -1,10 +1,10 @@
 In [[Hospice]], an old man named Grin offered you coins and Warforged limbs to accompany him to his home, [[Zalummat-Nadûrugal]], and defend it against a [[Screamer]] horde that would arrive in a few days.
 
-You accepted. Once there, you were surprised to find a thriving village somehow capable of farming pre-War fruit, vegetables, and livestock, despite the hellacious soil conditions of the Shattered Expanse. You pressed Grin about it, but he told you nothing, other than letting slip that the structure at the town's peak was important.
+You accepted. Once there, you were surprised to find a thriving village somehow capable of farming pre-War fruit, vegetables, and livestock, despite the hellacious soil conditions of the Shattered Expanse. Stranger yet, they had no defenses, yet had been able to survive raids up until this point. You pressed Grin about it, but he told you nothing, other than letting slip that the structure at the town's peak was important.
 
 You decided to sneak into the building at night, and find it to be a dance hall with an ornately engraved couple of dancers on the flooring. [[Gilgamesh]] follows the outlines of the dancers in a rhythmic pattern, and is struck with a heart attack by [[Lamensyat]]. Despite the surprise, you agree to defend the town after a meeting with Grin and Lelsie, the settlement's "Second".
 
-Unsatisfied with the mystery, you intimidated Grin into revealing the purpose of the hall: to provide dance worship to their lord Lamensyat, who had abandoned them only recently after a very skilled but uninteresting dancer delivered an unappealing performance.
+Unsatisfied with the mystery, you intimidated Grin into revealing the purpose of the hall: to provide dance worship to their lord Lamensyat, who had abandoned them only recently after a very skilled but uninteresting dancer delivered an unappealing performance. This explained their ability to thrive in the Expanse; raindancers provided fertile crops, and wardancers provided defenses. With Lamensyat gone, they had neither.
 
 You convinced Lelsie, apparently the best dancer in the village, to perform one last dance for Lamensyat - at the risk of her own health or life. [[Akira]] taught her a cultural dance of his people, an origin tale about the founding of his nation on the Sundered continent. Lelsie said she will infuse it with her own take as well.
 
