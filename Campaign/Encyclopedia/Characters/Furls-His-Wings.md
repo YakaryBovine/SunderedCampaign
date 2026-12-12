@@ -2,6 +2,6 @@ Furls-His-Wings is an incredibly powerful [[Celestial|angel]], possibly an archa
 
 Like all angels, Furls-His-Wings appears as an uncannily perfected specimen of humanity, not recognizable as such but simply better: he is larger, more aesthetically proportioned, and brighter than a human could hope to be. His voice is at once reassuring, empathetic, and domineering. His wings, however, are unique: they are like hundreds of small talons, which can be used to grasp or protect. He used his wings to hold the Sunlancer still from inside, and they are now severely damaged from the physical strain and the streams of sun-fire upon his back.
 
-He was once aligned with Kalumet, but these days his allegiances are unclear. He seems to be disillusioned with the Urzithans and the Triumvirate both.
+He was once aligned with Kalumet, but these days his allegiances are unclear. He seems to be disillusioned with the [[Urzithan Concordat|Urzithans]] and the Triumvirate both.
 
 His primary goal is to return to the Sunlancer to stop it from firing again in four months. He clearly knows more about its intended target than he's willing to share with you.
