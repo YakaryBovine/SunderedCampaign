@@ -4,4 +4,4 @@ Sabit has an assistant named Gunn, and owes much of her standing within the Coll
 
 When you first met Sabit, she had lost all of her limbs and was carried around on the back of a hulking ogre. You traded her the Superseeds you found in Forsyning in exchange for Gunn's services in identifying your [[Autocracy Digitised|compact disc]], nuclear power core, power armor, and laser rifle.
 
-The members of the Second Adventuring Party formed a strong relationship with Sabit after adventuring with her to Zalummat-Nadûrugal and harvesting her a fresh set of strong human limbs.
+The members of the Second Adventuring Party formed a strong relationship with Sabit after adventuring with her to [[Zalummat-Nadûrugal]] and harvesting her a fresh set of strong human limbs.
