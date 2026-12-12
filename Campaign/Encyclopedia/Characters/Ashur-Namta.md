@@ -1,4 +1,4 @@
-Ashur-Namta is a member of the Triumvirate, the Urzithan diety of Abundance in Desolation. They present the cultural pride of the Urzithan people in their ability to thrive in adverse circumstances, and in the once-hostile environment of the Great Desert.
+Ashur-Namta is a member of the Triumvirate, the Urzithan [[God|deity]] of Abundance in Desolation. They present the cultural pride of the Urzithan people in their ability to thrive in adverse circumstances, and in the once-hostile environment of the Great Desert.
 
 Unlike her brothers, Ashur-Namta has always been a major diety, worshipped in some form by most civilizations in the known world at one time or another during their histories, and especially by the Urzithans themselves.
 
