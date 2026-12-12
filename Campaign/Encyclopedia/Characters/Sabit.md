@@ -5,5 +5,3 @@ Sabit has an assistant named Gunn, and owes much of her standing within the Coll
 When you first met Sabit, she had lost all of her limbs and was carried around on the back of a hulking ogre. You traded her the Superseeds you found in Forsyning in exchange for Gunn's services in identifying your [[Autocracy Digitised|compact disc]], nuclear power core, power armor, and laser rifle.
 
 The members of the Second Adventuring Party formed a strong relationship with Sabit after adventuring with her to Zalummat-Nadûrugal and harvesting her a fresh set of strong human limbs.
-
-Sabit was the first person you told about your discovery of [[Skofnildr]]. She was astonishingly knowledge on the subject, having [[The Fourth Sect|vaguely alluded to it]] weeks earlier. Wracking her dusty, ancient memory, she recalled having written a book on the subject: The Fourth Sect. You also shared your concerns about the [[Divine Ebb|trickling-away of divine magic]]. [[Akira]] asked to retire from adventuring for a time and have Sabit become his patron, so that together they could spend time researching the problem.
