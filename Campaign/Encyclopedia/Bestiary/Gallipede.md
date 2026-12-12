@@ -1,0 +1,7 @@
+Gallipedes are massive, multi-legged creatures resembling a cross between rhinoceri and tardigrades. The Stalrad genetically engineered the first gallipdes in the early stages of the War, when seismic instability and widespread magical interference rendered mechanical transport systems unreliable.
+
+Gallipedes are virtually indestructible creatures, able to survive in any weather, and without food or water for months at a time - and when they do need to eat, they can eat nearly anything. Their bodies were made primarily for burrowing, but they can proceed overland just the same. A solid, shovel-like skull allows them to push through compacted dirt, and a ridged spine gives them stability pulling heavy objects over uneven terrain. They are completely blind, using feathery vibration feelers to detect motion instead.
+
+Each gallipede is obedient by design, imprinting on their handlers at birth, memorizing their handler's unique movement patterns. They respond only to subtle tactile signals, and can be extraordinarily difficult to direct for the untrained.
+
+The gallipedes that survived the war escaped to the underground caverns of the continent, some eventually being adopted by wasteland traders and travellers. Domesticated versions are highly valuable, as there are few other pack animals that can survive in the wastes.

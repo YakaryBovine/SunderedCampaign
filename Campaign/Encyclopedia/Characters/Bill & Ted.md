@@ -1,0 +1,1 @@
+Bill and Ted are a pair of bonded [[Gallipede|gallipedes]] the Second Adventuring Party bought from Hospice. They travelled with the party for a long time, all the way into the heart of Draumheim. When [[Gilgamesh]] retired to the hills to found Sarra's Rest, he took the pair with him.
